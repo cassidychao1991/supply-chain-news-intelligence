@@ -1,0 +1,16 @@
+check,result,what,detail
+A1,PASS,every chunk sent has a SUCCESS row in the 03B log,12/12
+A2,PASS,every record comes from a chunk that was sent,
+A3,PASS,token totals in the manifest match the requests made,extraction requests 3 vs batches 3; tokens 24000 (total requests 3 include the API test)
+B1,PASS,Step 4 validation failures (Appendix A) = 0,
+B2,PASS,record_id unique within its week,0 duplicated within a week
+B3,PASS,every event member is a countable record,0 not countable
+B4,PASS,every event has at least one record,
+B5,WARN,quotes not found in the page <= 5% (warn above 2%),3.7% (1 records)
+C1,PASS,a lead-time size is in weeks (or a percent change),
+C2,PASS,every size has a unit,
+C3,PASS,"range: low <= value <= high, and no high without low",
+C4,PASS,a multiple (times) is above 1,
+C5,PASS,a decrease is at most 100%,
+C6,PASS,every size is shown (magnitude_text),
+C7,PASS,a level reached (magnitude_to) belongs to a change,

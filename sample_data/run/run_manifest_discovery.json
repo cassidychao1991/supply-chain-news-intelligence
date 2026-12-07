@@ -1,0 +1,44 @@
+{
+  "run_id": "sample-run-2026-W45",
+  "note": "Made-up sample week: invented sources, companies, articles and records.",
+  "contract_version": "Data Contract v1.4",
+  "pipeline_phase": "sample (made-up data, no LLM call)",
+  "reporting_week": "2026-W45",
+  "publication_start_date": "2026-11-02",
+  "publication_end_date": "2026-11-08",
+  "collection_last_run_date": "2026-11-09",
+  "reporting_timezone": "America/Los_Angeles",
+  "source_master_path": "Key Master/Source_Master_sample.xlsx",
+  "keyword_master_path": "Key Master/Keyword_Master_sample.xlsx",
+  "articles": 12,
+  "late_articles": 1,
+  "chunks": 12,
+  "checkpoint_reviewer": "auto",
+  "checkpoint_decision": "AUTO_APPROVED",
+  "failed_checks": [],
+  "warnings": [],
+  "schema_versions": {
+    "03B_web_intelligence_raw_openai.csv": "03B-v7"
+  },
+  "token_usage_by_stage": [
+    {
+      "requests": 3,
+      "input_tokens": 20700,
+      "cached_input_tokens": 13800,
+      "output_tokens": 3300,
+      "reasoning_tokens": 1900,
+      "total_tokens": 24000,
+      "stage": "llm_batch_extraction",
+      "model_name": "hand-written sample",
+      "retries": 0
+    }
+  ],
+  "token_usage_total": {
+    "requests": 3,
+    "input_tokens": 20700,
+    "cached_input_tokens": 13800,
+    "output_tokens": 3300,
+    "reasoning_tokens": 1900,
+    "total_tokens": 24000
+  }
+}

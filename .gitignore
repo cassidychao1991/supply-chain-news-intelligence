@@ -1,0 +1,10 @@
+# data the jobs write (article text, registries, weekly outputs) and local settings
+pipeline_data/
+*.local.toml
+# Python and macOS
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# Excel lock files
+~$*

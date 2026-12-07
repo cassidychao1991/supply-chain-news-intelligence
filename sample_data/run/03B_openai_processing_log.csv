@@ -1,0 +1,13 @@
+batch_number,article_id,chunk_id,llm_status,records_extracted,llm_attempts,model_name,llm_error
+1,WEB001,WEB001_C01,SUCCESS,3,1,hand-written sample,
+1,WEB002,WEB002_C01,SUCCESS,3,1,hand-written sample,
+1,WEB003,WEB003_C01,SUCCESS,2,1,hand-written sample,
+1,WEB004,WEB004_C01,SUCCESS,3,1,hand-written sample,
+1,WEB005,WEB005_C01,SUCCESS,3,1,hand-written sample,
+2,WEB006,WEB006_C01,SUCCESS,2,1,hand-written sample,
+2,WEB007,WEB007_C01,SUCCESS,2,1,hand-written sample,
+2,WEB008,WEB008_C01,SUCCESS,1,1,hand-written sample,
+2,WEB009,WEB009_C01,SUCCESS,3,1,hand-written sample,
+2,WEB010,WEB010_C01,SUCCESS,3,1,hand-written sample,
+3,WEB011,WEB011_C01,SUCCESS,1,1,hand-written sample,
+3,WEB012,WEB012_C01,SUCCESS,1,1,hand-written sample,

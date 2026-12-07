@@ -1,0 +1,18 @@
+event_id,signal_type,market_effect,timeframe,week_start,macro_category
+EVT-2026W45-0001,Availability,Tightening,Current,2026-11-02,Memory
+EVT-2026W45-0002,Lead Time,Tightening,Current,2026-11-02,Memory
+EVT-2026W45-0003,Price,Tightening,Current,2026-11-02,Memory
+EVT-2026W45-0004,Price,Tightening,Forward,2026-11-02,Memory
+EVT-2026W45-0005,Lead Time,Neutral,Current,2026-11-02,Passives
+EVT-2026W45-0006,Price,Tightening,Current,2026-11-02,Passives
+EVT-2026W45-0007,Price,Tightening,Current,2026-11-02,Passives
+EVT-2026W45-0008,Price,Easing,Current,2026-11-02,Memory
+EVT-2026W45-0009,Lead Time,Tightening,Current,2026-11-02,Semiconductors
+EVT-2026W45-0010,Availability,Neutral,Current,2026-11-02,Passives
+EVT-2026W45-0011,Lifecycle,Tightening,Forward,2026-11-02,Passives
+EVT-2026W45-0012,Capacity,Neutral,Forward,2026-11-02,Semiconductors
+EVT-2026W45-0013,Availability,Tightening,Forward,2026-11-02,Printed Circuit Boards
+EVT-2026W45-0014,Lead Time,Tightening,Current,2026-11-02,Printed Circuit Boards
+EVT-2026W45-0015,Price,Neutral,Current,2026-11-02,Printed Circuit Boards
+EVT-2026W45-0016,Lead Time,Easing,Current,2026-11-02,Semiconductors
+EVT-2026W45-0017,Availability,Neutral,Current,2026-11-02,Passives

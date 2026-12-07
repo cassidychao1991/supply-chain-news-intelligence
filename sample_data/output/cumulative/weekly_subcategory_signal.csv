@@ -1,0 +1,8 @@
+macro_category,subcategory,week_start,tightening_families,easing_families,mixed_families,neutral_families,net_signal,lean
+Memory,DRAM,2026-11-02,1,0,0,0,1,Tightening
+Memory,Flash,2026-11-02,0,1,0,0,-1,Easing
+Passives,Capacitors,2026-11-02,2,0,0,0,2,Tightening
+Passives,Resistors & Inductors,2026-11-02,0,0,0,1,0,Balanced
+Printed Circuit Boards,Bare Boards,2026-11-02,1,0,0,1,1,Tightening
+Semiconductors,Microcontrollers & Processors,2026-11-02,1,0,0,0,1,Tightening
+Semiconductors,Power & Analog,2026-11-02,0,1,0,0,-1,Easing

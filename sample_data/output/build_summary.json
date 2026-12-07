@@ -1,0 +1,49 @@
+{
+  "run_id": "sample-run-2026-W45",
+  "schema_version": "03B-v7",
+  "publication_window": [
+    "2026-11-02",
+    "2026-11-08"
+  ],
+  "reporting_weeks": [
+    "2026-W45"
+  ],
+  "keyword_master": "Keyword_Master_sample.xlsx",
+  "records": 27,
+  "records_in_tables": 26,
+  "countable": 22,
+  "late": {
+    "LATE_DROPPED": 1
+  },
+  "not_counted": {
+    "Quote not found": 1,
+    "Historical period": 1,
+    "Background remark": 1,
+    "Unmapped": 1
+  },
+  "events": 17,
+  "events_by_week": {
+    "2026-W45": 17
+  },
+  "events_by_category": {
+    "Memory": 5,
+    "Passives": 6,
+    "Semiconductors": 3,
+    "Printed Circuit Boards": 3
+  },
+  "events_by_display_page": {
+    "Category": 16,
+    "Upstream context": 1
+  },
+  "actions": {
+    "PROCURE_EARLY": 3,
+    "MONITOR": 7,
+    "NEGOTIATE": 2,
+    "NO_ACTION": 5
+  },
+  "validation_failures": {
+    "record": {},
+    "event": {},
+    "weekly_category_signal": {}
+  }
+}

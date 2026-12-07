@@ -1,0 +1,13 @@
+family_summary_id,week_start,macro_category,subcategory,product_family,event_count,source_count,now_vote,outlook_vote,now_tightening_events,now_easing_events,now_neutral_events,outlook_tightening_events,outlook_easing_events,outlook_neutral_events,strongest_action,top_event_id,display_page,lead_time_table_subcategory
+PFS-2026W45-Memory_DRAM,2026-11-02,Memory,DRAM,DRAM,3,2,Tightening,,3,0,0,0,0,0,PROCURE_EARLY,EVT-2026W45-0002,Category,DRAM
+PFS-2026W45-Memory_HBM,2026-11-02,Memory,DRAM,HBM,1,2,,Tightening,0,0,0,1,0,0,NEGOTIATE,EVT-2026W45-0004,Category,No lead-time data
+PFS-2026W45-Memory_NAND_Flash,2026-11-02,Memory,Flash,NAND Flash,1,1,Easing,,0,1,0,0,0,0,MONITOR,EVT-2026W45-0008,Category,Flash memory
+PFS-2026W45-Passives_Chip_resistors,2026-11-02,Passives,Resistors & Inductors,Chip resistors,1,1,Neutral,,0,0,1,0,0,0,NO_ACTION,EVT-2026W45-0017,Category,Resistors
+PFS-2026W45-Passives_MLCC,2026-11-02,Passives,Capacitors,MLCC,3,2,Tightening,,1,0,2,0,0,0,NEGOTIATE,EVT-2026W45-0006,Category,Ceramic capacitors
+PFS-2026W45-Passives_Tantalum_capacitors,2026-11-02,Passives,Capacitors,Tantalum capacitors,2,2,Tightening,Tightening,1,0,0,1,0,0,MONITOR,EVT-2026W45-0007,Category,Tantalum capacitors
+PFS-2026W45-Printed_Circuit_Boards_Copper_clad_laminate,2026-11-02,Printed Circuit Boards,Substrates & Laminates,Copper clad laminate,1,1,,Tightening,0,0,0,1,0,0,MONITOR,EVT-2026W45-0013,Category,No lead-time data
+PFS-2026W45-Printed_Circuit_Boards_HDI_PCB,2026-11-02,Printed Circuit Boards,Bare Boards,HDI PCB,1,1,Tightening,,1,0,0,0,0,0,MONITOR,EVT-2026W45-0014,Category,Printed circuit boards
+PFS-2026W45-Printed_Circuit_Boards_PCB,2026-11-02,Printed Circuit Boards,Bare Boards,PCB,1,1,Neutral,,0,0,1,0,0,0,NO_ACTION,EVT-2026W45-0015,Category,Printed circuit boards
+PFS-2026W45-Semiconductors_Foundry_services,2026-11-02,Semiconductors,Foundry & Advanced Packaging,Foundry services,1,1,,Neutral,0,0,0,0,0,1,NO_ACTION,EVT-2026W45-0012,Upstream context,No lead-time data
+PFS-2026W45-Semiconductors_Microcontrollers_MCU,2026-11-02,Semiconductors,Microcontrollers & Processors,Microcontrollers (MCU),1,2,Tightening,,1,0,0,0,0,0,PROCURE_EARLY,EVT-2026W45-0009,Category,Microcontrollers
+PFS-2026W45-Semiconductors_PMIC,2026-11-02,Semiconductors,Power & Analog,PMIC,1,1,Easing,,0,1,0,0,0,0,MONITOR,EVT-2026W45-0016,Category,Power management

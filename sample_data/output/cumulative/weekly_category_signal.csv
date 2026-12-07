@@ -1,0 +1,5 @@
+macro_category,week_start,tightening_events,easing_events,neutral_events,mixed_events,net_signal,lean,streak_weeks,is_building,trend_read,families_now,families_outlook,tightening_families_outlook,easing_families_outlook,mixed_families_outlook,neutral_families_outlook,articles_with_claims,sources_with_claims,top_source,top_source_record_share,top_source_claim_share,source_concentration_warning,collection_mode,coverage_note
+Memory,2026-11-02,1,1,0,0,0,Balanced,1,False,Balanced this week,2,1,1,0,0,0,3,2,Component Market Review,0.625,0.4,True,scheduled,
+Semiconductors,2026-11-02,1,1,0,0,0,Balanced,1,False,Balanced this week,2,0,0,0,0,0,3,3,Component Market Review,0.5,0.333,False,scheduled,
+Passives,2026-11-02,2,0,1,0,2,Tightening,1,False,Leaning tightening for 1 week; tightening in 1 of the last 3 weeks,3,1,1,0,0,0,3,2,Passive Parts Weekly,0.571,0.5,True,scheduled,
+Printed Circuit Boards,2026-11-02,1,0,1,0,1,Tightening,1,False,Mixed; tightening slightly ahead; tightening in 1 of the last 3 weeks,2,1,1,0,0,0,1,1,Fab Line News,1.0,1.0,False,scheduled,

@@ -1,0 +1,54 @@
+# Web pipeline - settings for the scheduled jobs (Data Contract v1.4, sections 2.6 and 8.4).
+# Relative paths are read from the project folder (the folder that holds pipeline/).
+
+[paths]
+notebook       = "Web_Extraction_OpenAI_Luna_Batched_Complete_with_Crawling_v1_Website_Discovery.ipynb"
+source_master  = "Key Master/Source_Master_sample.xlsx"
+keyword_master = "Key Master/Keyword_Master_sample.xlsx"
+data_dir       = "pipeline_data"     # registries, daily and weekly folders, logs
+# Folder synced by the OneDrive app that Power BI reads. Step 4 copies Step4_Review_<Monday>.xlsx into it when the
+# Power BI file check passes; a file of the same name is never overwritten. Empty = nothing is copied.
+onedrive_dir   = ""
+
+[schedule]
+# All times are in this timezone, whatever the computer's own timezone is.
+timezone          = "America/Los_Angeles"
+daily_time        = "06:00"          # daily discovery (no LLM)
+weekly_day        = "Monday"
+weekly_time       = "07:00"          # weekly job, once that Monday's daily run is done; it takes the
+                                     # articles of the daily runs up to and including that Monday (8.4)
+weekly_alert_time = "14:00"          # an alert goes out if the weekly package is not built by this time (2026-11-20)
+
+[daily]
+max_publication_age_days = 1         # publication window of a daily run: the run date and the day before it (2026-10-29)
+duplicate_lookback_days  = 7         # duplicate check: compare with the articles of the 7 days before the run
+
+[weekly]
+late_max_days      = 7               # late articles: published up to this many days before the reporting week
+token_budget       = 350000          # C1: recorded only, never stops the run
+low_pass_count     = 20              # V1 bounds for the first four weeks; then 0.5x-2x the median
+high_pass_count    = 100
+source_usual_min   = 3               # S1: a source that usually passes this many a week
+
+[phase2]
+# After the weekly package, `due` runs the week's LLM extraction and Step 4 on this computer (2026-11-09).
+# Paid OpenAI calls every week, approved by the owner on 2026-11-09; no token limit yet (contract 8.2, open).
+enabled      = true
+api_key_file = "~/.openai_api_key"   # read into the job's environment only; never printed or written
+usd_per_million_tokens = 0.33        # blended price for the cost line of the weekly summary; 0 = no cost shown
+                                     # 0.33: our account, US$6.22 for 18.8M tokens, 2026-08-24 to 11-21
+
+[alerts]
+# Email (2026-11-20): one summary per finished week, and an alert only when the week cannot be built without a
+# person (weekly package, LLM extraction or Step 4 failed; no daily run finished for two days).
+# Gmail SMTP: smtp_user is the Gmail account that sends; its app password (Google account > Security >
+# App passwords) is saved by the owner in password_file, outside the project. Nothing else holds it.
+enabled       = true
+smtp_host     = "smtp.gmail.com"
+smtp_port     = 465
+smtp_user     = ""                  # the sending mail address (Runbook 5.3)
+password_file = "~/.newsintel_smtp_password"
+recipients    = []                  # for example ["buyer@example.com", "it@example.com"]
+# One line in the summary after "Copied to the OneDrive folder", for example "Power BI refreshes at 09:00 Pacific."
+# Empty = "Power BI shows it after its next scheduled refresh." Set it once the report's refresh time is known.
+powerbi_refresh_note = ""
